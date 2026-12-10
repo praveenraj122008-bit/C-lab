@@ -1,0 +1,68 @@
+PROGRAM:
+#include <stdio.h>
+int main()
+{
+    int answer, score = 0;
+ 
+    printf("===== QUIZ APPLICATION =====\n");
+ 
+    printf("\n1. Who is the father of C language?\n");
+    printf("1. James Gosling\n");
+    printf("2. Dennis Ritchie\n");
+    printf("3. Bjarne Stroustrup\n");
+    printf("4. Guido van Rossum\n");
+    printf("Enter your answer: ");
+    scanf("%d", &answer);
+    if(answer == 2)
+        score++;
+ 
+    printf("\n2. Which symbol is used to end a statement in C?\n");
+    printf("1. :\n");
+    printf("2. .\n");
+    printf("3. ;\n");
+    printf("4. ,\n");
+    printf("Enter your answer: ");
+    scanf("%d", &answer);
+    if(answer == 3)
+        score++;
+ 
+    printf("\n3. Which function is used to display output in C?\n");
+    printf("1. scanf()\n");
+    printf("2. printf()\n");
+    printf("3. main()\n");
+    printf("4. return()\n");
+    printf("Enter your answer: ");
+    scanf("%d", &answer);
+    if(answer == 2)
+        score++;
+ 
+    printf("\n4. Which data type is used for integers?\n");
+    printf("1. float\n");
+    printf("2. char\n");
+    printf("3. int\n");
+    printf("4. double\n");
+    printf("Enter your answer: ");
+    scanf("%d", &answer);
+    if(answer == 3)
+        score++;
+ 
+    printf("\n5. Which header file is used for printf()?\n");
+    printf("1. stdio.h\n");
+    printf("2. math.h\n");
+    printf("3. string.h\n");
+    printf("4. conio.h\n");
+    printf("Enter your answer: ");
+    scanf("%d", &answer);
+    if(answer == 1)
+        score++;
+ 
+    printf("\n===== QUIZ RESULT =====\n");
+    printf("Your Score: %d / 5\n", score);
+ 
+    if(score >= 3)
+        printf("Result: PASS\n");
+    else
+        printf("Result: FAIL\n");
+ 
+    return 0;
+}
